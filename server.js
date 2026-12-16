@@ -16,7 +16,7 @@ const io = new Server(httpServer, {
   },
 });
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT ?? 3000);
 
 // Serve public static assets
 app.use(express.static(path.join(__dirname, 'public')));
@@ -2484,5 +2484,5 @@ io.on('connection', (socket) => {
 });
 
 httpServer.listen(PORT, '0.0.0.0', () => {
-  console.log(`Exploding Kittens Server running on port ${PORT}`);
+  console.log(`Combustion Cats server running on port ${PORT}`);
 });
