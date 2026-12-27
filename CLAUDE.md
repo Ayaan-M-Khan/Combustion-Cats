@@ -8,7 +8,7 @@ Run from the root unless noted. These worked when this file was written, except 
 
 | What | Command | Notes |
 |---|---|---|
-| Install | `npm install --legacy-peer-deps` | Plain `npm install` fails; see below |
+| Install | `npm install` |  |
 | Run | `npm start` | `http://localhost:3000`, or set `PORT` |
 | Syntax check | `npm run build` | Only checks `server.js`. `lint` does the same |
 
@@ -22,7 +22,6 @@ Run from the root unless noted. These worked when this file was written, except 
 
 ## Rules
 
-- Plain `npm install`, which the README gives, stops with ERESOLVE because Vite 8 wants a newer `esbuild` than `package.json` allows.
 - A rule change usually needs both `server.js` and `public/index.html`.
 - There are no automated tests. Try a change with two browser sessions in one room.
 - `.env.example` lists `GEMINI_API_KEY`, but no code reads it. The game runs without any keys.
